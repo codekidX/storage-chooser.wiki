@@ -7,7 +7,7 @@ Just like a AlertDialog Builder this Chooser has a same structure of implementat
 ### Initialize a builder
 
 `
-StorageChooser.Builder builder = new StorageChooser.Builder();
+StorageChooser chooser = new StorageChooser.Builder();
 `
 
 Now that your Builder is initialized you can pass the following parameters to the Storage Chooser.
@@ -27,11 +27,11 @@ Now that your Builder is initialized you can pass the following parameters to th
 
 * **build()**
 
--> this will build the Storage Chooser Dialog. 
+-> this will return the StorageChooser object. 
 
 At this point you can just show the dialog by
 
 
 `
-builder.show();
+chooser.show();
 `
