@@ -1,4 +1,5 @@
 You can add your own colors to button and texts although the address bar will follow your _colorPrimary_ color
+
 `
     <!-- TextView -->
     <color name="memory_status_color">#de6565</color>
