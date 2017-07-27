@@ -36,3 +36,37 @@ builder.setTheme(theme);
 This way you can have multiple schemes of storage-chooser theme depending upon your use case. This is how paranoid_theme looks:
 
 ![](https://i.imgur.com/xLs9aN5.png)
+
+### Default Themes
+
+There are basically 2 default themes available for storage-chooser. Without the `setTheme` method the theme used by storage-chooser will be `default_light` color scheme which can be accessed by
+`theme.getDefaultTheme();`
+
+and another one is dark theme which follows your app color primarily with dark accent
+`theme.getDefaultDarkTheme()`
+
+both of them returns an `int[]`.
+
+## Manipulating Default Themes
+
+Since `theme.getDefaultTheme();` returns an int array it can be easily manipulated to create your own color scheme through code.
+
+Say if you want to change only the list background to your desired color, you would do something like this
+
+```
+// use the theme instance created above
+int[] myScheme = theme.getDefaultTheme();
+
+// setting my own color for list backgrounds
+// this is overview dialog list color
+myScheme[StorageChooser.Theme.OVERVIEW_BG_INDEX] = getColor(R.id.list_bg);
+// this is secondary dialog list color
+myScheme[StorageChooser.Theme.SEC_BG_INDEX] = getColor(R.id.list_bg);
+
+// now lets set your custom scheme
+theme.setScheme(myScheme);
+
+// apply it to chooser
+builder.setTheme(theme);
+```
+Now you have your custom theme with your custom list background.
