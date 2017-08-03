@@ -59,9 +59,9 @@ int[] myScheme = theme.getDefaultTheme();
 
 // setting my own color for list backgrounds
 // this is overview dialog list color
-myScheme[StorageChooser.Theme.OVERVIEW_BG_INDEX] = getColor(R.id.list_bg);
+myScheme[StorageChooser.Theme.OVERVIEW_BG_INDEX] = getColor(R.color.list_bg);
 // this is secondary dialog list color
-myScheme[StorageChooser.Theme.SEC_BG_INDEX] = getColor(R.id.list_bg);
+myScheme[StorageChooser.Theme.SEC_BG_INDEX] = getColor(R.color.list_bg);
 
 // now lets set your custom scheme
 theme.setScheme(myScheme);
