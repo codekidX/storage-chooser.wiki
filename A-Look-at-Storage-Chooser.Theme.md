@@ -53,7 +53,7 @@ Since `theme.getDefaultTheme();` returns an int array it can be easily manipulat
 
 Say if you want to change only the list background to your desired color, you would do something like this
 
-```
+```java
 // use the theme instance created above
 int[] myScheme = theme.getDefaultTheme();
 
